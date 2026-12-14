@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<defs><linearGradient id="wash" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F4EA"/><stop offset="1" stop-color="#EDE7D6"/></linearGradient></defs>
+<rect width="1200" height="1200" fill="url(#wash)"/>
+<rect width="1200" height="96" fill="#11403C"/><rect y="96" width="1200" height="6" fill="#D9912F"/>
+<text x="60" y="62" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="24" font-weight="600" letter-spacing="6">WEEK 01</text>
+<text x="1140" y="62" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="21" font-weight="600" letter-spacing="4" text-anchor="end">CH 1 · A NEW WAY OF ORGANIZING</text>
+<text x="60" y="178" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="50" font-weight="700">Change is not transformation</text>
+<text x="60" y="240" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="34" font-weight="400">two words, two completely different journeys</text>
+<text x="60" y="318" fill="#C25B3F" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="23" font-style="italic">Most reorganizations alter practices. Buurtzorg altered consciousness — and the structures followed.</text>
+<!-- left panel: change -->
+<rect x="80" y="380" width="490" height="560" rx="18" fill="#FFFFFF" stroke="#6FA287" stroke-width="2"/>
+<rect x="80" y="380" width="490" height="86" rx="18" fill="#6FA287"/>
+<text x="325" y="436" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="34" font-weight="700" text-anchor="middle">CHANGE</text>
+<text x="120" y="520" fill="#11403C" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="23">• New practices, old structures</text>
+<text x="120" y="572" fill="#11403C" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="23">• Rearranges what already exists</text>
+<text x="120" y="624" fill="#11403C" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="23">• Driven by efficiency questions: how?</text>
+<text x="120" y="676" fill="#11403C" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="23">• Hierarchy stays; behavior is adjusted</text>
+<text x="120" y="728" fill="#11403C" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="23">• Reversible under pressure</text>
+<rect x="120" y="790" width="410" height="110" rx="12" fill="#F0EDE0"/>
+<text x="140" y="836" fill="#5A5142" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="21" font-style="italic">"We merged, restructured, re-titled —</text>
+<text x="140" y="868" fill="#5A5142" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="21" font-style="italic">and the care got worse."</text>
+<!-- right panel: transformation -->
+<rect x="630" y="380" width="490" height="560" rx="18" fill="#FFFFFF" stroke="#157A6E" stroke-width="3"/>
+<rect x="630" y="380" width="490" height="86" rx="18" fill="#157A6E"/>
+<text x="875" y="436" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="34" font-weight="700" text-anchor="middle">TRANSFORMATION</text>
+<text x="670" y="520" fill="#11403C" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="23">• Shift in consciousness and creativity</text>
+<text x="670" y="572" fill="#11403C" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="23">• Produces genuinely new structures</text>
+<text x="670" y="624" fill="#11403C" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="23">• Driven by effectiveness questions: why?</text>
+<text x="670" y="676" fill="#11403C" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="23">• Management becomes an enabler only</text>
+<text x="670" y="728" fill="#11403C" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="23">• Self-sustaining: mindset carries it</text>
+<rect x="670" y="790" width="410" height="110" rx="12" fill="#E5EFE8"/>
+<text x="690" y="836" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="21" font-style="italic">"We asked why we exist —</text>
+<text x="690" y="868" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="21" font-style="italic">and the layers became unnecessary."</text>
+<text x="600" y="1010" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="24" font-style="italic" text-anchor="middle">Management is legitimate only when it serves the purpose of the company's existence.</text>
+<rect y="1100" width="1200" height="100" fill="#11403C"/><rect y="1100" width="1200" height="3" fill="#D9912F"/>
+<text x="60" y="1140" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="21" font-style="italic">Organizational Innovation by Integrating Simplification — Learning from Buurtzorg Nederland</text>
+<text x="60" y="1168" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" opacity="0.85">Nandram, S. S. (2015). Springer. DOI 10.1007/978-3-319-11725-6</text>
+<text x="1140" y="1156" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" font-weight="700" letter-spacing="4" text-anchor="end">IST</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<defs><linearGradient id="wash" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F4EA"/><stop offset="1" stop-color="#EDE7D6"/></linearGradient></defs>
+<rect width="1200" height="1200" fill="url(#wash)"/>
+<rect width="1200" height="96" fill="#11403C"/><rect y="96" width="1200" height="6" fill="#D9912F"/>
+<text x="60" y="62" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="24" font-weight="600" letter-spacing="6">WEEK 03</text>
+<text x="1140" y="62" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="21" font-weight="600" letter-spacing="4" text-anchor="end">CH 2 · START-UP SEQUENCE</text>
+<text x="60" y="178" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="50" font-weight="700">Five stages — in this order</text>
+<text x="60" y="240" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="34" font-weight="400">Buurtzorg's organizational innovation sequence</text>
+<text x="60" y="318" fill="#C25B3F" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="23" font-style="italic">Purpose first, primary process second, structure and tech after, leadership simplification last. Never start with structure.</text>
+<!-- staircase -->
+<g font-family="'Source Sans Pro',Calibri,sans-serif">
+<rect x="90" y="840" width="1020" height="90" rx="12" fill="#11403C"/>
+<text x="130" y="880" fill="#D9912F" font-size="28" font-weight="700">1</text>
+<text x="170" y="880" fill="#F7F4EA" font-size="25" font-weight="600">Revitalize community-based care</text>
+<text x="170" y="912" fill="#F7F4EA" font-size="19" opacity="0.85">return to the original purpose of the craft</text>
+<rect x="150" y="730" width="960" height="90" rx="12" fill="#157A6E"/>
+<text x="190" y="770" fill="#D9912F" font-size="28" font-weight="700">2</text>
+<text x="230" y="770" fill="#F7F4EA" font-size="25" font-weight="600">Organize the primary process holistically, around the client</text>
+<text x="230" y="802" fill="#F7F4EA" font-size="19" opacity="0.85">one whole person, one whole service — not tariff lines</text>
+<rect x="210" y="620" width="900" height="90" rx="12" fill="#3D8B7A"/>
+<text x="250" y="660" fill="#F7F4EA" font-size="28" font-weight="700">3</text>
+<text x="290" y="660" fill="#F7F4EA" font-size="25" font-weight="600">Self-managed teams + supportive back office</text>
+<text x="290" y="692" fill="#F7F4EA" font-size="19" opacity="0.85">max ~12 per team; HQ supports, never directs</text>
+<rect x="270" y="510" width="840" height="90" rx="12" fill="#6FA287"/>
+<text x="310" y="550" fill="#11403C" font-size="28" font-weight="700">4</text>
+<text x="350" y="550" fill="#11403C" font-size="25" font-weight="600">Simplify the management architecture + explore ICT</text>
+<text x="350" y="582" fill="#11403C" font-size="19" opacity="0.85">remove layers; build technology for the frontline</text>
+<rect x="330" y="400" width="780" height="90" rx="12" fill="#D9912F"/>
+<text x="370" y="440" fill="#11403C" font-size="28" font-weight="700">5</text>
+<text x="410" y="440" fill="#11403C" font-size="25" font-weight="600">Simplify the leadership style</text>
+<text x="410" y="472" fill="#11403C" font-size="19" opacity="0.9">lead the purpose, not the people</text>
+</g>
+<text x="600" y="1010" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="24" font-style="italic" text-anchor="middle">A sequencing template for founding — or converting — any purpose-driven organization.</text>
+<rect y="1100" width="1200" height="100" fill="#11403C"/><rect y="1100" width="1200" height="3" fill="#D9912F"/>
+<text x="60" y="1140" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="21" font-style="italic">Organizational Innovation by Integrating Simplification — Learning from Buurtzorg Nederland</text>
+<text x="60" y="1168" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" opacity="0.85">Nandram, S. S. (2015). Springer. DOI 10.1007/978-3-319-11725-6</text>
+<text x="1140" y="1156" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" font-weight="700" letter-spacing="4" text-anchor="end">IST</text>
+</svg>

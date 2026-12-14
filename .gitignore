@@ -1,0 +1,11 @@
+# >>> publish-managed: private files, kept out of the public repo
+/access-codes.txt
+/data/access-codes.js
+*.bak
+.~lock.*
+/Thumbs.db
+/Desktop.ini
+/assets/downloads/consulting-facilitation-guide.md
+/assets/downloads/consulting-diagnostic-worksheet.md
+# <<< publish-managed
+

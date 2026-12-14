@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1684 2384" width="1684" height="2384">
+<defs><linearGradient id="wash" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F4EA"/><stop offset="1" stop-color="#EDE7D6"/></linearGradient></defs>
+<rect width="1684" height="2384" fill="url(#wash)"/>
+<!-- header -->
+<rect width="1684" height="290" fill="#11403C"/><rect y="290" width="1684" height="10" fill="#D9912F"/>
+<text x="90" y="110" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="30" font-weight="600" letter-spacing="8">SPRINGER · MANAGEMENT FOR PROFESSIONALS · 2015</text>
+<text x="90" y="185" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="62" font-weight="700">Organizational Innovation by Integrating Simplification</text>
+<text x="90" y="245" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="38" font-style="italic" opacity="0.9">Learning from Buurtzorg Nederland — Sharda S. Nandram</text>
+<!-- the case -->
+<text x="90" y="395" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="42" font-weight="700">The case: a national care system with no managers</text>
+<g font-family="'Source Serif Pro',Cambria,Georgia,serif">
+<rect x="90" y="430" width="355" height="150" rx="16" fill="#157A6E"/>
+<text x="267" y="505" fill="#F7F4EA" font-size="52" font-weight="700" text-anchor="middle">55,000</text><text x="267" y="552" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="23" text-anchor="middle">clients</text>
+<rect x="473" y="430" width="355" height="150" rx="16" fill="#11403C"/>
+<text x="650" y="505" fill="#F7F4EA" font-size="52" font-weight="700" text-anchor="middle">698</text><text x="650" y="552" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="23" text-anchor="middle">self-managed teams</text>
+<rect x="856" y="430" width="355" height="150" rx="16" fill="#D9912F"/>
+<text x="1033" y="505" fill="#11403C" font-size="52" font-weight="700" text-anchor="middle">~40%</text><text x="1033" y="552" fill="#11403C" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="23" text-anchor="middle">lower costs than peers</text>
+<rect x="1239" y="430" width="355" height="150" rx="16" fill="#C25B3F"/>
+<text x="1416" y="505" fill="#F7F4EA" font-size="52" font-weight="700" text-anchor="middle">9.1</text><text x="1416" y="552" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="23" text-anchor="middle">client satisfaction</text>
+</g>
+<text x="90" y="650" fill="#5A5142" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="26">From 300 clients (2007) to €220M turnover and 7,188 employees (2013) — HQ ≈ 39 FTE, coaches ≈ 13 FTE, zero advertising. Method: Classic Grounded Theory.</text>
+<!-- core category -->
+<rect x="90" y="700" width="1504" height="180" rx="20" fill="#11403C"/>
+<text x="120" y="765" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="26" font-weight="700" letter-spacing="4">THE CORE CATEGORY</text>
+<text x="120" y="818" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="36" font-weight="700">Integrating Simplification — engage in simplicity, refrain from complexity,</text>
+<text x="120" y="860" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="36" font-weight="700">to avoid disintegration (wastage, alienation, control over trust).</text>
+<!-- three principles -->
+<text x="90" y="975" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="42" font-weight="700">Three principles — a standing loop</text>
+<g font-family="'Source Sans Pro',Calibri,sans-serif">
+<rect x="90" y="1010" width="480" height="280" rx="18" fill="#157A6E"/>
+<text x="330" y="1080" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="34" font-weight="700" text-anchor="middle">1 · NEEDING</text>
+<text x="330" y="1130" fill="#F7F4EA" font-size="24" text-anchor="middle">What does the client need?</text>
+<text x="330" y="1168" fill="#F7F4EA" font-size="24" text-anchor="middle">Why do we do it as we always do?</text>
+<text x="330" y="1206" fill="#F7F4EA" font-size="24" text-anchor="middle">How does it help the client?</text>
+<text x="330" y="1256" fill="#D9912F" font-size="24" font-weight="700" text-anchor="middle">→ reset the habit</text>
+<rect x="602" y="1010" width="480" height="280" rx="18" fill="#11403C"/>
+<text x="842" y="1080" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="34" font-weight="700" text-anchor="middle">2 · RETHINKING</text>
+<text x="842" y="1130" fill="#F7F4EA" font-size="24" text-anchor="middle">What is really going on?</text>
+<text x="842" y="1168" fill="#F7F4EA" font-size="24" text-anchor="middle">Are we doing the right things?</text>
+<text x="842" y="1206" fill="#F7F4EA" font-size="24" text-anchor="middle">Is there a simpler way?</text>
+<text x="842" y="1256" fill="#D9912F" font-size="24" font-weight="700" text-anchor="middle">→ reset the mind</text>
+<rect x="1114" y="1010" width="480" height="280" rx="18" fill="#C25B3F"/>
+<text x="1354" y="1080" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="34" font-weight="700" text-anchor="middle">3 · COMMON SENSING</text>
+<text x="1354" y="1130" fill="#F7F4EA" font-size="24" text-anchor="middle">What do I require for it?</text>
+<text x="1354" y="1168" fill="#F7F4EA" font-size="24" text-anchor="middle">How to bring it into practice?</text>
+<text x="1354" y="1206" fill="#F7F4EA" font-size="24" text-anchor="middle">Does it improve client focus?</text>
+<text x="1354" y="1256" fill="#F7F4EA" font-size="24" font-weight="700" text-anchor="middle">→ reallocate, renew</text>
+</g>
+<!-- five dimensions -->
+<text x="90" y="1390" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="42" font-weight="700">Five dimensions × four levels</text>
+<g font-family="'Source Sans Pro',Calibri,sans-serif">
+<rect x="90" y="1425" width="1504" height="130" rx="16" fill="#157A6E"/>
+<text x="120" y="1478" fill="#D9912F" font-size="24" font-weight="700">VITAL — MANAGE BY TRUST</text>
+<text x="120" y="1525" fill="#F7F4EA" font-size="29" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-weight="700">1 · Attunement to the Client &#160;&#160;&#160; 2 · Subtle Craftsmanship</text>
+<rect x="90" y="1575" width="1504" height="130" rx="16" fill="#6FA287"/>
+<text x="120" y="1628" fill="#11403C" font-size="24" font-weight="700">PHYSICAL &amp; MENTAL — MANAGE BY SUPPORTING FACILITIES</text>
+<text x="120" y="1675" fill="#11403C" font-size="29" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-weight="700">3 · Intrapreneurial Team Freedom &#160;&#160;&#160; 4 · Pragmatic Will with ICT</text>
+<rect x="90" y="1725" width="1504" height="130" rx="16" fill="#11403C"/>
+<text x="120" y="1778" fill="#D9912F" font-size="24" font-weight="700">PSYCHIC / HIGHER MENTAL — THE BINDING FACTOR</text>
+<text x="120" y="1825" fill="#F7F4EA" font-size="29" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-weight="700">5 · Leading Higher Purpose — humanity over bureaucracy</text>
+</g>
+<!-- practitioner rules -->
+<text x="90" y="1955" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="42" font-weight="700">Practitioner rules</text>
+<g font-family="'Source Sans Pro',Calibri,sans-serif" font-size="27" fill="#11403C">
+<text x="90" y="2015">✓ Primary-process test: keep a structure only if it enables serving the client</text>
+<text x="90" y="2060">✓ Teams ≤ 12, with 3–4 caregivers per client; coaches facilitate (1:45), never decide</text>
+<text x="90" y="2105">✓ Safeguards (60% norm) as boundaries — never as the dominating goal</text>
+<text x="90" y="2150">✓ ICT must give the frontline time and insight, not the accountants statistics</text>
+<text x="90" y="2195">✓ In VUCA: push sensing and decision power down — never build control up</text>
+<text x="90" y="2240" fill="#C25B3F">✗ Don't copy Buurtzorg's practices — transplant the principles, redesign for context</text>
+</g>
+<!-- footer -->
+<rect y="2284" width="1684" height="100" fill="#11403C"/><rect y="2284" width="1684" height="4" fill="#D9912F"/>
+<text x="90" y="2330" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="24" font-style="italic">Nandram, S. S. (2015). Organizational Innovation by Integrating Simplification. Springer.</text>
+<text x="90" y="2362" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="19" opacity="0.85">DOI 10.1007/978-3-319-11725-6 · ISBN 978-3-319-11724-9 · link.springer.com/book/10.1007/978-3-319-11725-6</text>
+<text x="1594" y="2345" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="22" font-weight="700" letter-spacing="6" text-anchor="end">IST</text>
+</svg>

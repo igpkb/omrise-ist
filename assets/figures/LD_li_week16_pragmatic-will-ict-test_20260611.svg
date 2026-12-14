@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<defs><linearGradient id="wash" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F4EA"/><stop offset="1" stop-color="#EDE7D6"/></linearGradient></defs>
+<rect width="1200" height="1200" fill="url(#wash)"/>
+<rect width="1200" height="96" fill="#11403C"/><rect y="96" width="1200" height="6" fill="#D9912F"/>
+<text x="60" y="62" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="24" font-weight="600" letter-spacing="6">WEEK 16</text>
+<text x="1140" y="62" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="21" font-weight="600" letter-spacing="4" text-anchor="end">CH 7 · PRAGMATIC WILL</text>
+<text x="60" y="178" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="50" font-weight="700">Does your system serve the frontline,</text>
+<text x="60" y="240" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="50" font-weight="700">or only the accountants?</text>
+<text x="60" y="318" fill="#C25B3F" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="23" font-style="italic">The Pragmatic Will ICT test — three properties every system must pass.</text>
+<g font-family="'Source Sans Pro',Calibri,sans-serif">
+<rect x="90" y="380" width="1020" height="170" rx="16" fill="#FFFFFF" stroke="#157A6E" stroke-width="3"/>
+<circle cx="170" cy="465" r="42" fill="#157A6E"/><text x="170" y="478" fill="#F7F4EA" font-size="34" font-weight="700" text-anchor="middle">1</text>
+<text x="240" y="438" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="27" font-weight="700">Flexible support of the primary process</text>
+<text x="240" y="478" fill="#5A5142" font-size="20">frontline accesses and records data anytime, anywhere · back office keeps a helicopter view only</text>
+<text x="240" y="512" fill="#5A5142" font-size="20">data entry attuned to team practice — the system fits the teams, not vice versa</text>
+<rect x="90" y="575" width="1020" height="170" rx="16" fill="#FFFFFF" stroke="#6FA287" stroke-width="3"/>
+<circle cx="170" cy="660" r="42" fill="#6FA287"/><text x="170" y="673" fill="#11403C" font-size="34" font-weight="700" text-anchor="middle">2</text>
+<text x="240" y="633" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="27" font-weight="700">Stepwise creativity</text>
+<text x="240" y="673" fill="#5A5142" font-size="20">effectual — built from available means, co-created with users · frugal — do only what is necessary</text>
+<text x="240" y="707" fill="#5A5142" font-size="20">every release must reduce complexity for the user, or it is wrong regardless of management value</text>
+<rect x="90" y="770" width="1020" height="170" rx="16" fill="#FFFFFF" stroke="#D9912F" stroke-width="3"/>
+<circle cx="170" cy="855" r="42" fill="#D9912F"/><text x="170" y="868" fill="#11403C" font-size="34" font-weight="700" text-anchor="middle">3</text>
+<text x="240" y="828" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="27" font-weight="700">Systematic assessment</text>
+<text x="240" y="868" fill="#5A5142" font-size="20">a shared content standard (Buurtzorg: the Omaha System) · quality improvement and learning</text>
+<text x="240" y="902" fill="#5A5142" font-size="20">standing question: "how does my activity serve the mission — can the impact be made transparent?"</text>
+</g>
+<text x="600" y="1010" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="24" font-style="italic" text-anchor="middle">ICT is a wing, not a cage. Reject systems that serve accounting before the frontline.</text>
+<rect y="1100" width="1200" height="100" fill="#11403C"/><rect y="1100" width="1200" height="3" fill="#D9912F"/>
+<text x="60" y="1140" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="21" font-style="italic">Organizational Innovation by Integrating Simplification — Learning from Buurtzorg Nederland</text>
+<text x="60" y="1168" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" opacity="0.85">Nandram, S. S. (2015). Springer. DOI 10.1007/978-3-319-11725-6</text>
+<text x="1140" y="1156" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" font-weight="700" letter-spacing="4" text-anchor="end">IST</text>
+</svg>

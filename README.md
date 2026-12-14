@@ -1,0 +1,13 @@
+# Integrating Simplification — companion website
+
+Static, server-free companion site for "Organizational Innovation by Integrating Simplification: Learning from Buurtzorg Nederland" (Nandram, Springer 2015).
+
+**Run locally:** double-click `launch.bat` (syncs cover/decks/figures from the book folder, zips the skill, serves at http://localhost:8742).
+**Deploy:** double-click `deploy.bat` (Cloudflare Pages via wrangler, or GitHub Pages; first-time instructions printed).
+
+Structure: thin HTML shells + `render.js`; all content in `data/book-data.js`, `data/concepts.js`, `data/scan-index.js` (rewritten by the scheduled scan task), `data/consultants.js`, `data/skill-context.js`. Figures sync from `books/integrating simplication book/deliverables/media/svg/`.
+
+*Author-run companion site. Official book page: https://link.springer.com/book/10.1007/978-3-319-11725-6*
+
+## Site conventions (apply to every author-book site)
+Bilingual EN/NL: all copy in `data/book-data.js`+`data/concepts.js` (EN) AND `data/nl/*.nl.js` (NL) — edit both; UI strings in render.js I18N. Two-tier header: utility row (Downloads/Order/Contact + EN|NL switcher top right) above the serif primary nav. Home stat tiles carry `href` (clickable). Every scan evidence entry needs a public source URL — the report page renders a "Sources consulted" section from them. Header brand = full official title + official subtitle (smaller, accent color, from window.BOOK_EN — never translated). Scan page is map-first: map left with the selected organization's panel on its right (overall score, field bars, K-strip, evidence, report link; deepest-scanned org preselected; quick-select chips), then the searchable instrument explorer (6 fields / 19 properties / 52 indicators), then the visual methodology in short (4-step pipeline, six field cards, method card linking on to about-scan.html), self-scan last with a quick/deep toggle. The deep methodology lives on `about-scan.html` (data-page="aboutscan"), which highlights under Scan in the nav and computes its figures live from the instrument and the scan index — never hard-code a number into it. Bump the `?v=` cache version in the HTML shells after any css/js/data change (same version on every page). Every page carries an inline SVG favicon (data-URI link tag, book initial on theme color). Bat files: goto-style, `py -3`/`python -V` detection. Before declaring any change done: `node --check` every edited .js, verify EN/NL key parity (book-data vs nl/book-data.nl, concepts vs nl/concepts.nl), and grep for TODO/console.log/localhost. Full conventions + verification checklist: `../../tools/book-to-website/AUTHOR-BOOK-PIPELINE.md`.

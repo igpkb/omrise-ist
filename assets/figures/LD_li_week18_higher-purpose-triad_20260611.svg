@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<defs><linearGradient id="wash" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F4EA"/><stop offset="1" stop-color="#EDE7D6"/></linearGradient></defs>
+<rect width="1200" height="1200" fill="url(#wash)"/>
+<rect width="1200" height="96" fill="#11403C"/><rect y="96" width="1200" height="6" fill="#D9912F"/>
+<text x="60" y="62" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="24" font-weight="600" letter-spacing="6">WEEK 18</text>
+<text x="1140" y="62" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="21" font-weight="600" letter-spacing="4" text-anchor="end">CH 8 · LEADING HIGHER PURPOSE</text>
+<text x="60" y="178" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="50" font-weight="700">Lead the purpose, not the people</text>
+<text x="60" y="240" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="34" font-weight="400">the leadership triad, mapped to the three IST principles</text>
+<text x="60" y="318" fill="#C25B3F" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="23" font-style="italic">When the purpose is clear and owned by everyone, conventional management becomes largely unnecessary.</text>
+<!-- triangle -->
+<path d="M 600 400 L 920 880 L 280 880 Z" fill="none" stroke="#6FA287" stroke-width="4"/>
+<circle cx="600" cy="400" r="120" fill="#157A6E"/>
+<text x="600" y="378" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="23" font-weight="700" text-anchor="middle">Humanity over</text>
+<text x="600" y="406" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="23" font-weight="700" text-anchor="middle">Bureaucracy</text>
+<text x="600" y="438" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="17" text-anchor="middle">belief system · needing</text>
+<circle cx="280" cy="880" r="120" fill="#11403C"/>
+<text x="280" y="858" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="23" font-weight="700" text-anchor="middle">Integrating</text>
+<text x="280" y="886" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="23" font-weight="700" text-anchor="middle">Roles</text>
+<text x="280" y="918" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="17" text-anchor="middle">founder's roles · rethinking</text>
+<circle cx="920" cy="880" r="120" fill="#C25B3F"/>
+<text x="920" y="858" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="23" font-weight="700" text-anchor="middle">Smart</text>
+<text x="920" y="886" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="23" font-weight="700" text-anchor="middle">Communication</text>
+<text x="920" y="918" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="17" text-anchor="middle">rare, simple · common sensing</text>
+<circle cx="600" cy="730" r="98" fill="#F7F4EA" stroke="#D9912F" stroke-width="4"/>
+<text x="600" y="716" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="22" font-weight="700" text-anchor="middle">the higher</text>
+<text x="600" y="744" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="22" font-weight="700" text-anchor="middle">purpose</text>
+<text x="600" y="772" fill="#5A5142" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" text-anchor="middle">best possible care</text>
+<g font-family="'Source Sans Pro',Calibri,sans-serif" font-size="20" fill="#5A5142">
+<text x="600" y="985" text-anchor="middle">Test: employees inspired by — not dependent on — the leader. Stewardship, not agency.</text>
+<text x="600" y="1020" text-anchor="middle" fill="#11403C" font-style="italic" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="23">Scarcity gives weight: the less leadership talks, the more each message shapes culture.</text>
+</g>
+<rect y="1100" width="1200" height="100" fill="#11403C"/><rect y="1100" width="1200" height="3" fill="#D9912F"/>
+<text x="60" y="1140" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="21" font-style="italic">Organizational Innovation by Integrating Simplification — Learning from Buurtzorg Nederland</text>
+<text x="60" y="1168" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" opacity="0.85">Nandram, S. S. (2015). Springer. DOI 10.1007/978-3-319-11725-6</text>
+<text x="1140" y="1156" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" font-weight="700" letter-spacing="4" text-anchor="end">IST</text>
+</svg>

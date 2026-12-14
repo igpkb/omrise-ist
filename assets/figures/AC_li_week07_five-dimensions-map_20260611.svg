@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<defs><linearGradient id="wash" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F4EA"/><stop offset="1" stop-color="#EDE7D6"/></linearGradient></defs>
+<rect width="1200" height="1200" fill="url(#wash)"/>
+<rect width="1200" height="96" fill="#11403C"/><rect y="96" width="1200" height="6" fill="#D9912F"/>
+<text x="60" y="62" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="24" font-weight="600" letter-spacing="6">WEEK 07</text>
+<text x="1140" y="62" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="21" font-weight="600" letter-spacing="4" text-anchor="end">CH 3 · THE FIVE DIMENSIONS</text>
+<text x="60" y="178" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="50" font-weight="700">Five dimensions, three managing modes</text>
+<text x="60" y="240" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="34" font-weight="400">where the IST principles operate — and how each is managed</text>
+<text x="60" y="318" fill="#C25B3F" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="23" font-style="italic">The classic mistake: controlling what should run on trust, and merely trusting what needs facilities.</text>
+<g font-family="'Source Sans Pro',Calibri,sans-serif">
+<!-- vital band -->
+<rect x="80" y="380" width="1040" height="190" rx="16" fill="#157A6E"/>
+<text x="110" y="425" fill="#D9912F" font-size="20" font-weight="700" letter-spacing="3">VITAL LEVEL — MANAGE BY TRUST</text>
+<rect x="110" y="450" width="485" height="96" rx="12" fill="#F7F4EA"/>
+<text x="352" y="492" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="26" font-weight="700" text-anchor="middle">1 · Attunement to the Client</text>
+<text x="352" y="524" fill="#5A5142" font-size="18" text-anchor="middle">rhythm · professional · emotional · context · temporal</text>
+<rect x="615" y="450" width="485" height="96" rx="12" fill="#F7F4EA"/>
+<text x="857" y="492" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="26" font-weight="700" text-anchor="middle">2 · Subtle Craftsmanship</text>
+<text x="857" y="524" fill="#5A5142" font-size="18" text-anchor="middle">self-managed teams · synergy · Fingerspitzengefühl</text>
+<!-- physical/mental band -->
+<rect x="80" y="600" width="1040" height="190" rx="16" fill="#6FA287"/>
+<text x="110" y="645" fill="#11403C" font-size="20" font-weight="700" letter-spacing="3">PHYSICAL &amp; MENTAL LEVEL — MANAGE BY SUPPORTING FACILITIES</text>
+<rect x="110" y="670" width="485" height="96" rx="12" fill="#F7F4EA"/>
+<text x="352" y="712" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="26" font-weight="700" text-anchor="middle">3 · Intrapreneurial Team Freedom</text>
+<text x="352" y="744" fill="#5A5142" font-size="18" text-anchor="middle">entrepreneurial behavior · conditions · safeguards</text>
+<rect x="615" y="670" width="485" height="96" rx="12" fill="#F7F4EA"/>
+<text x="857" y="712" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="26" font-weight="700" text-anchor="middle">4 · Pragmatic Will with ICT</text>
+<text x="857" y="744" fill="#5A5142" font-size="18" text-anchor="middle">flexible support · stepwise creativity · assessment</text>
+<!-- psychic band -->
+<rect x="80" y="820" width="1040" height="170" rx="16" fill="#11403C"/>
+<text x="110" y="865" fill="#D9912F" font-size="20" font-weight="700" letter-spacing="3">PSYCHIC / HIGHER-MENTAL LEVEL — THE BINDING FACTOR</text>
+<rect x="110" y="890" width="990" height="80" rx="12" fill="#F7F4EA"/>
+<text x="605" y="925" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="27" font-weight="700" text-anchor="middle">5 · Leading Higher Purpose</text>
+<text x="605" y="956" fill="#5A5142" font-size="18" text-anchor="middle">humanity over bureaucracy · integrating roles · smart communication — binds primary and secondary processes</text>
+</g>
+<text x="600" y="1040" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="24" font-style="italic" text-anchor="middle">Place every function on this map before deciding how to manage it.</text>
+<rect y="1100" width="1200" height="100" fill="#11403C"/><rect y="1100" width="1200" height="3" fill="#D9912F"/>
+<text x="60" y="1140" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="21" font-style="italic">Organizational Innovation by Integrating Simplification — Learning from Buurtzorg Nederland</text>
+<text x="60" y="1168" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" opacity="0.85">Nandram, S. S. (2015). Springer. DOI 10.1007/978-3-319-11725-6</text>
+<text x="1140" y="1156" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" font-weight="700" letter-spacing="4" text-anchor="end">IST</text>
+</svg>

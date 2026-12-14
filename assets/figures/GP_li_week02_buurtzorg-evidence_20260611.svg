@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<defs><linearGradient id="wash" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F4EA"/><stop offset="1" stop-color="#EDE7D6"/></linearGradient></defs>
+<rect width="1200" height="1200" fill="url(#wash)"/>
+<rect width="1200" height="96" fill="#11403C"/><rect y="96" width="1200" height="6" fill="#D9912F"/>
+<text x="60" y="62" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="24" font-weight="600" letter-spacing="6">WEEK 02</text>
+<text x="1140" y="62" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="21" font-weight="600" letter-spacing="4" text-anchor="end">CH 2 · THE EVIDENCE</text>
+<text x="60" y="178" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="50" font-weight="700">No managers. 40% lower costs.</text>
+<text x="60" y="240" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="34" font-weight="400">what Buurtzorg Nederland proved in seven years</text>
+<text x="60" y="318" fill="#C25B3F" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="23" font-style="italic">From 300 clients in 2007 to a national system — on word of mouth, with zero advertising.</text>
+<!-- stat cards -->
+<g font-family="'Source Serif Pro',Cambria,Georgia,serif">
+<rect x="80" y="380" width="330" height="180" rx="16" fill="#157A6E"/>
+<text x="245" y="470" fill="#F7F4EA" font-size="56" font-weight="700" text-anchor="middle">55,000</text>
+<text x="245" y="520" fill="#F7F4EA" font-size="22" text-anchor="middle" opacity="0.9">clients (2013)</text>
+<rect x="435" y="380" width="330" height="180" rx="16" fill="#11403C"/>
+<text x="600" y="470" fill="#F7F4EA" font-size="56" font-weight="700" text-anchor="middle">698</text>
+<text x="600" y="520" fill="#F7F4EA" font-size="22" text-anchor="middle" opacity="0.9">self-managed teams</text>
+<rect x="790" y="380" width="330" height="180" rx="16" fill="#6FA287"/>
+<text x="955" y="470" fill="#F7F4EA" font-size="56" font-weight="700" text-anchor="middle">7,188</text>
+<text x="955" y="520" fill="#F7F4EA" font-size="22" text-anchor="middle" opacity="0.9">employees, 0 managers</text>
+<rect x="80" y="590" width="330" height="180" rx="16" fill="#D9912F"/>
+<text x="245" y="680" fill="#11403C" font-size="56" font-weight="700" text-anchor="middle">~40%</text>
+<text x="245" y="730" fill="#11403C" font-size="22" text-anchor="middle">lower costs than peers</text>
+<rect x="435" y="590" width="330" height="180" rx="16" fill="#C25B3F"/>
+<text x="600" y="680" fill="#F7F4EA" font-size="56" font-weight="700" text-anchor="middle">9.1 / 8.9</text>
+<text x="600" y="730" fill="#F7F4EA" font-size="22" text-anchor="middle" opacity="0.95">client / employee satisfaction</text>
+<rect x="790" y="590" width="330" height="180" rx="16" fill="#157A6E"/>
+<text x="955" y="680" fill="#F7F4EA" font-size="56" font-weight="700" text-anchor="middle">€220M</text>
+<text x="955" y="730" fill="#F7F4EA" font-size="22" text-anchor="middle" opacity="0.9">turnover (2013)</text>
+</g>
+<rect x="80" y="810" width="1040" height="130" rx="16" fill="#FFFFFF" stroke="#157A6E" stroke-width="2"/>
+<text x="600" y="864" fill="#11403C" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="24" text-anchor="middle">Back office ≈ 39 FTE + ≈ 13 FTE regional coaches — supporting all 7,188 employees.</text>
+<text x="600" y="906" fill="#157A6E" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="24" font-weight="600" text-anchor="middle">The hierarchy was not flattened. It was never built.</text>
+<text x="600" y="1010" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="24" font-style="italic" text-anchor="middle">The question the book answers: what makes these numbers possible — and transferable?</text>
+<rect y="1100" width="1200" height="100" fill="#11403C"/><rect y="1100" width="1200" height="3" fill="#D9912F"/>
+<text x="60" y="1140" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="21" font-style="italic">Organizational Innovation by Integrating Simplification — Learning from Buurtzorg Nederland</text>
+<text x="60" y="1168" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" opacity="0.85">Nandram, S. S. (2015). Springer. DOI 10.1007/978-3-319-11725-6</text>
+<text x="1140" y="1156" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" font-weight="700" letter-spacing="4" text-anchor="end">IST</text>
+</svg>
