@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<defs><linearGradient id="wash" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F4EA"/><stop offset="1" stop-color="#EDE7D6"/></linearGradient></defs>
+<rect width="1200" height="1200" fill="url(#wash)"/>
+<rect width="1200" height="96" fill="#11403C"/><rect y="96" width="1200" height="6" fill="#D9912F"/>
+<text x="60" y="62" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="24" font-weight="600" letter-spacing="6">WEEK 19</text>
+<text x="1140" y="62" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="21" font-weight="600" letter-spacing="4" text-anchor="end">CH 9 · BEYOND NONAKA</text>
+<text x="60" y="178" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="50" font-weight="700">Three layers of knowing</text>
+<text x="60" y="240" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="34" font-weight="400">explicit · tacit · subtle — each layer needs different management</text>
+<text x="60" y="318" fill="#C25B3F" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="23" font-style="italic">IST's scientific contribution: a knowledge layer finer than tacit — sensed before it can be articulated.</text>
+<!-- iceberg-like layers -->
+<g font-family="'Source Sans Pro',Calibri,sans-serif">
+<rect x="150" y="390" width="900 " height="170" rx="16" fill="#6FA287"/>
+<text x="190" y="445" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="30" font-weight="700">EXPLICIT</text>
+<text x="190" y="486" fill="#11403C" font-size="21">documented, codified — protocols, manuals, records</text>
+<text x="190" y="522" fill="#11403C" font-size="21" font-weight="600">manage with: systems</text>
+<text x="1010" y="445" fill="#11403C" font-size="44" text-anchor="end" opacity="0.5">▣</text>
+<rect x="150" y="585" width="900" height="170" rx="16" fill="#157A6E"/>
+<text x="190" y="640" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="30" font-weight="700">TACIT</text>
+<text x="190" y="681" fill="#F7F4EA" font-size="21">known but hard to articulate — skills, experience (Nonaka's SECI)</text>
+<text x="190" y="717" fill="#F7F4EA" font-size="21" font-weight="600">manage with: socialization — pairing, mentoring, communities</text>
+<rect x="150" y="780" width="900" height="170" rx="16" fill="#11403C"/>
+<text x="190" y="835" fill="#D9912F" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="30" font-weight="700">SUBTLE</text>
+<text x="190" y="876" fill="#F7F4EA" font-size="21">finer than tacit — cues sensed before articulation (Fingerspitzengefühl)</text>
+<text x="190" y="912" fill="#D9912F" font-size="21" font-weight="600">manage with: trust — it cannot be documented, only permitted</text>
+</g>
+<text x="600" y="1020" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="24" font-style="italic" text-anchor="middle">Check your knowledge management: does it force the subtle layer into articulation — and destroy it?</text>
+<rect y="1100" width="1200" height="100" fill="#11403C"/><rect y="1100" width="1200" height="3" fill="#D9912F"/>
+<text x="60" y="1140" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="21" font-style="italic">Organizational Innovation by Integrating Simplification — Learning from Buurtzorg Nederland</text>
+<text x="60" y="1168" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" opacity="0.85">Nandram, S. S. (2015). Springer. DOI 10.1007/978-3-319-11725-6</text>
+<text x="1140" y="1156" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" font-weight="700" letter-spacing="4" text-anchor="end">IST</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<defs><linearGradient id="wash" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F4EA"/><stop offset="1" stop-color="#EDE7D6"/></linearGradient></defs>
+<rect width="1200" height="1200" fill="url(#wash)"/>
+<rect width="1200" height="96" fill="#11403C"/><rect y="96" width="1200" height="6" fill="#D9912F"/>
+<text x="60" y="62" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="24" font-weight="600" letter-spacing="6">WEEK 05</text>
+<text x="1140" y="62" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="21" font-weight="600" letter-spacing="4" text-anchor="end">CH 3 · THE CORE CATEGORY</text>
+<text x="60" y="178" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="50" font-weight="700">Integrating Simplification</text>
+<text x="60" y="240" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="34" font-weight="400">engage in simplicity, refrain from complexity — to avoid disintegration</text>
+<text x="60" y="318" fill="#C25B3F" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="23" font-style="italic">A grounded theory induced from Buurtzorg via Classic Grounded Theory — not a slogan, a failure-prevention discipline.</text>
+<!-- two forces -->
+<circle cx="380" cy="630" r="210" fill="#157A6E" opacity="0.92"/>
+<text x="380" y="560" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="30" font-weight="700" text-anchor="middle">INTEGRATING</text>
+<text x="380" y="606" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="20" text-anchor="middle">harmonize interests, resources,</text>
+<text x="380" y="634" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="20" text-anchor="middle">beliefs and decisive power</text>
+<text x="380" y="662" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="20" text-anchor="middle">toward one shared purpose</text>
+<text x="380" y="712" fill="#D9912F" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="22" font-style="italic" text-anchor="middle">toward a whole</text>
+<circle cx="820" cy="630" r="210" fill="#11403C" opacity="0.92"/>
+<text x="820" y="560" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="30" font-weight="700" text-anchor="middle">SIMPLIFICATION</text>
+<text x="820" y="606" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="20" text-anchor="middle">refrain from structures, rules</text>
+<text x="820" y="634" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="20" text-anchor="middle">and systems that do not serve</text>
+<text x="820" y="662" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="20" text-anchor="middle">the primary process</text>
+<text x="820" y="712" fill="#D9912F" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="22" font-style="italic" text-anchor="middle">away from complexity</text>
+<!-- disintegration panel -->
+<rect x="90" y="880" width="1020" height="130" rx="16" fill="#FFFFFF" stroke="#C25B3F" stroke-width="3"/>
+<text x="600" y="922" fill="#C25B3F" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="26" font-weight="700" text-anchor="middle">What it prevents: DISINTEGRATION</text>
+<text x="600" y="958" fill="#5A5142" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="21" text-anchor="middle">wastage of time, money, material · motive/value imbalance · alienated employees</text>
+<text x="600" y="988" fill="#5A5142" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="21" text-anchor="middle">ignored primary processes · control dominating trust · ethical decline</text>
+<rect y="1100" width="1200" height="100" fill="#11403C"/><rect y="1100" width="1200" height="3" fill="#D9912F"/>
+<text x="60" y="1140" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="21" font-style="italic">Organizational Innovation by Integrating Simplification — Learning from Buurtzorg Nederland</text>
+<text x="60" y="1168" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" opacity="0.85">Nandram, S. S. (2015). Springer. DOI 10.1007/978-3-319-11725-6</text>
+<text x="1140" y="1156" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" font-weight="700" letter-spacing="4" text-anchor="end">IST</text>
+</svg>

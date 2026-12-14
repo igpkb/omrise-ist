@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<defs><linearGradient id="wash" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F4EA"/><stop offset="1" stop-color="#EDE7D6"/></linearGradient></defs>
+<rect width="1200" height="1200" fill="url(#wash)"/>
+<rect width="1200" height="96" fill="#11403C"/><rect y="96" width="1200" height="6" fill="#D9912F"/>
+<text x="60" y="62" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="24" font-weight="600" letter-spacing="6">WEEK 20</text>
+<text x="1140" y="62" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="21" font-weight="600" letter-spacing="4" text-anchor="end">CH 10 · VUCA NAVIGATION</text>
+<text x="60" y="178" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="50" font-weight="700">Never answer VUCA with more control</text>
+<text x="60" y="240" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="34" font-weight="400">the IST counter-move for each element of turbulence</text>
+<text x="60" y="318" fill="#C25B3F" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="23" font-style="italic">Push sensing and decision power down — instead of building forecasting and control up.</text>
+<g font-family="'Source Sans Pro',Calibri,sans-serif">
+<!-- header row -->
+<text x="320" y="420" fill="#8A4A3A" font-size="22" font-weight="700" letter-spacing="3" text-anchor="middle">THE ENVIRONMENT THROWS…</text>
+<text x="880" y="420" fill="#157A6E" font-size="22" font-weight="700" letter-spacing="3" text-anchor="middle">…IST ANSWERS WITH</text>
+<!-- rows -->
+<rect x="90" y="450" width="460" height="110" rx="14" fill="#C25B3F"/>
+<text x="120" y="497" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="27" font-weight="700">Volatility</text>
+<text x="120" y="533" fill="#F7F4EA" font-size="19" opacity="0.9">fast, unstable swings</text>
+<path d="M 560 505 L 630 505" stroke="#11403C" stroke-width="5"/><path d="M 618 491 L 644 505 L 618 519 Z" fill="#11403C"/>
+<rect x="650" y="450" width="460" height="110" rx="14" fill="#157A6E"/>
+<text x="680" y="497" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="25" font-weight="700">The standing three-question loop</text>
+<text x="680" y="533" fill="#F7F4EA" font-size="19" opacity="0.9">needing → rethinking → common sensing, restarted</text>
+<rect x="90" y="580" width="460" height="110" rx="14" fill="#C25B3F" opacity="0.88"/>
+<text x="120" y="627" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="27" font-weight="700">Uncertainty</text>
+<text x="120" y="663" fill="#F7F4EA" font-size="19" opacity="0.9">the future won't be forecast</text>
+<path d="M 560 635 L 630 635" stroke="#11403C" stroke-width="5"/><path d="M 618 621 L 644 635 L 618 649 Z" fill="#11403C"/>
+<rect x="650" y="580" width="460" height="110" rx="14" fill="#157A6E" opacity="0.92"/>
+<text x="680" y="627" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="25" font-weight="700">Frontline sensing</text>
+<text x="680" y="663" fill="#F7F4EA" font-size="19" opacity="0.9">attunement + craftsmanship over central forecasting</text>
+<rect x="90" y="710" width="460" height="110" rx="14" fill="#C25B3F" opacity="0.76"/>
+<text x="120" y="757" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="27" font-weight="700">Complexity</text>
+<text x="120" y="793" fill="#F7F4EA" font-size="19" opacity="0.9">too many moving parts</text>
+<path d="M 560 765 L 630 765" stroke="#11403C" stroke-width="5"/><path d="M 618 751 L 644 765 L 618 779 Z" fill="#11403C"/>
+<rect x="650" y="710" width="460" height="110" rx="14" fill="#157A6E" opacity="0.84"/>
+<text x="680" y="757" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="25" font-weight="700">Integrative simplification</text>
+<text x="680" y="793" fill="#F7F4EA" font-size="19" opacity="0.9">of structure — fewer layers, clearer primary process</text>
+<rect x="90" y="840" width="460" height="110" rx="14" fill="#C25B3F" opacity="0.64"/>
+<text x="120" y="887" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="27" font-weight="700">Ambiguity</text>
+<text x="120" y="923" fill="#F7F4EA" font-size="19" opacity="0.9">signals that read both ways</text>
+<path d="M 560 895 L 630 895" stroke="#11403C" stroke-width="5"/><path d="M 618 881 L 644 895 L 618 909 Z" fill="#11403C"/>
+<rect x="650" y="840" width="460" height="110" rx="14" fill="#157A6E" opacity="0.76"/>
+<text x="680" y="887" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="25" font-weight="700">Higher purpose as anchor</text>
+<text x="680" y="923" fill="#F7F4EA" font-size="19" opacity="0.9">one interpretive frame everyone owns</text>
+</g>
+<text x="600" y="1025" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="24" font-style="italic" text-anchor="middle">Transplant principles, not practices — IST transfers; Buurtzorg's specific form is context-bound.</text>
+<rect y="1100" width="1200" height="100" fill="#11403C"/><rect y="1100" width="1200" height="3" fill="#D9912F"/>
+<text x="60" y="1140" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="21" font-style="italic">Organizational Innovation by Integrating Simplification — Learning from Buurtzorg Nederland</text>
+<text x="60" y="1168" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" opacity="0.85">Nandram, S. S. (2015). Springer. DOI 10.1007/978-3-319-11725-6</text>
+<text x="1140" y="1156" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" font-weight="700" letter-spacing="4" text-anchor="end">IST</text>
+</svg>

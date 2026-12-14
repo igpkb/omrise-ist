@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<defs><linearGradient id="wash" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F4EA"/><stop offset="1" stop-color="#EDE7D6"/></linearGradient></defs>
+<rect width="1200" height="1200" fill="url(#wash)"/>
+<rect width="1200" height="96" fill="#11403C"/><rect y="96" width="1200" height="6" fill="#D9912F"/>
+<text x="60" y="62" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="24" font-weight="600" letter-spacing="6">WEEK 08</text>
+<text x="1140" y="62" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="21" font-weight="600" letter-spacing="4" text-anchor="end">CH 3 · THE FOUR LEVELS</text>
+<text x="60" y="178" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="50" font-weight="700">An organization is not one thing</text>
+<text x="60" y="240" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="34" font-weight="400">four levels of organizational life — each needs different handling</text>
+<text x="60" y="318" fill="#C25B3F" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="23" font-style="italic">IST's quiet radicalism: not everything in an organization responds to the same management instrument.</text>
+<!-- concentric arcs / stacked pyramid -->
+<g font-family="'Source Sans Pro',Calibri,sans-serif">
+<ellipse cx="600" cy="700" rx="460" ry="270" fill="#6FA287" opacity="0.45"/>
+<ellipse cx="600" cy="700" rx="360" ry="210" fill="#6FA287" opacity="0.7"/>
+<ellipse cx="600" cy="700" rx="255" ry="150" fill="#157A6E"/>
+<ellipse cx="600" cy="700" rx="140" ry="84" fill="#11403C"/>
+<text x="600" y="690" fill="#D9912F" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="25" font-weight="700" text-anchor="middle">PSYCHIC</text>
+<text x="600" y="722" fill="#F7F4EA" font-size="17" text-anchor="middle">higher purpose binds all</text>
+<text x="600" y="585" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="24" font-weight="700" text-anchor="middle">VITAL</text>
+<text x="600" y="612" fill="#F7F4EA" font-size="16" text-anchor="middle">attunement &amp; craftsmanship — trust</text>
+<text x="600" y="515" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="24" font-weight="700" text-anchor="middle">MENTAL</text>
+<text x="600" y="542" fill="#11403C" font-size="16" text-anchor="middle">thinking, rethinking, ICT design — facilities</text>
+<text x="600" y="458" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="24" font-weight="700" text-anchor="middle">PHYSICAL</text>
+<text x="600" y="485" fill="#11403C" font-size="16" text-anchor="middle">structures, teams, platforms — facilities</text>
+</g>
+<g font-family="'Source Sans Pro',Calibri,sans-serif" font-size="20">
+<rect x="90" y="880" width="500 " height="120" rx="14" fill="#FFFFFF" stroke="#157A6E" stroke-width="2"/>
+<text x="115" y="922" fill="#157A6E" font-size="21" font-weight="700">MISTAKE 1 — controlling the vital</text>
+<text x="115" y="954" fill="#5A5142">KPI-managing attunement and craftsmanship</text>
+<text x="115" y="982" fill="#5A5142">kills exactly what produces the results.</text>
+<rect x="610" y="880" width="500" height="120" rx="14" fill="#FFFFFF" stroke="#C25B3F" stroke-width="2"/>
+<text x="635" y="922" fill="#C25B3F" font-size="21" font-weight="700">MISTAKE 2 — only trusting the physical</text>
+<text x="635" y="954" fill="#5A5142">Teams and ICT need real facilities and agreed</text>
+<text x="635" y="982" fill="#5A5142">safeguards — goodwill alone starves them.</text>
+</g>
+<rect y="1100" width="1200" height="100" fill="#11403C"/><rect y="1100" width="1200" height="3" fill="#D9912F"/>
+<text x="60" y="1140" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="21" font-style="italic">Organizational Innovation by Integrating Simplification — Learning from Buurtzorg Nederland</text>
+<text x="60" y="1168" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" opacity="0.85">Nandram, S. S. (2015). Springer. DOI 10.1007/978-3-319-11725-6</text>
+<text x="1140" y="1156" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" font-weight="700" letter-spacing="4" text-anchor="end">IST</text>
+</svg>

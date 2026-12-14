@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<defs><linearGradient id="wash" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F4EA"/><stop offset="1" stop-color="#EDE7D6"/></linearGradient></defs>
+<rect width="1200" height="1200" fill="url(#wash)"/>
+<rect width="1200" height="96" fill="#11403C"/><rect y="96" width="1200" height="6" fill="#D9912F"/>
+<text x="60" y="62" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="24" font-weight="600" letter-spacing="6">WEEK 06</text>
+<text x="1140" y="62" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="21" font-weight="600" letter-spacing="4" text-anchor="end">CH 3 · THE THREE PRINCIPLES</text>
+<text x="60" y="178" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="50" font-weight="700">Needing · Rethinking · Common Sensing</text>
+<text x="60" y="240" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="34" font-weight="400">the standing loop at the heart of IST</text>
+<text x="60" y="318" fill="#C25B3F" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="23" font-style="italic">Run by everyone, at every level. Restart it whenever the client's situation changes.</text>
+<!-- circular loop -->
+<circle cx="600" cy="680" r="250" fill="none" stroke="#6FA287" stroke-width="4" stroke-dasharray="10 8"/>
+<path d="M 600 426 L 622 396 L 578 396 Z" fill="#6FA287"/>
+<!-- node 1: needing (top) -->
+<circle cx="600" cy="430" r="118" fill="#157A6E"/>
+<text x="600" y="410" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="29" font-weight="700" text-anchor="middle">NEEDING</text>
+<text x="600" y="444" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="18" text-anchor="middle">what does the client need?</text>
+<text x="600" y="470" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="18" text-anchor="middle">why do we do it this way?</text>
+<text x="600" y="504" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="17" font-weight="700" text-anchor="middle">→ reset the habit</text>
+<!-- node 2: rethinking (bottom right) -->
+<circle cx="818" cy="800" r="118" fill="#11403C"/>
+<text x="818" y="778" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="29" font-weight="700" text-anchor="middle">RETHINKING</text>
+<text x="818" y="812" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="18" text-anchor="middle">what is really going on?</text>
+<text x="818" y="838" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="18" text-anchor="middle">is there a simpler way?</text>
+<text x="818" y="872" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="17" font-weight="700" text-anchor="middle">→ reset the mind</text>
+<!-- node 3: common sensing (bottom left) -->
+<circle cx="382" cy="800" r="118" fill="#C25B3F"/>
+<text x="382" y="770" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="26" font-weight="700" text-anchor="middle">COMMON</text>
+<text x="382" y="800" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="26" font-weight="700" text-anchor="middle">SENSING</text>
+<text x="382" y="832" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="18" text-anchor="middle">how do we bring the simpler</text>
+<text x="382" y="856" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="18" text-anchor="middle">way into practice?</text>
+<text x="382" y="888" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="17" font-weight="700" text-anchor="middle">→ reallocate, renew</text>
+<!-- center -->
+<text x="600" y="672" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="24" font-weight="700" text-anchor="middle">the client's situation</text>
+<text x="600" y="702" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="24" font-weight="700" text-anchor="middle">changed? restart.</text>
+<text x="600" y="1010" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="24" font-style="italic" text-anchor="middle">Skipping to implementation produces busy-work. Rethinking without implementing produces lofty talk.</text>
+<rect y="1100" width="1200" height="100" fill="#11403C"/><rect y="1100" width="1200" height="3" fill="#D9912F"/>
+<text x="60" y="1140" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="21" font-style="italic">Organizational Innovation by Integrating Simplification — Learning from Buurtzorg Nederland</text>
+<text x="60" y="1168" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" opacity="0.85">Nandram, S. S. (2015). Springer. DOI 10.1007/978-3-319-11725-6</text>
+<text x="1140" y="1156" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" font-weight="700" letter-spacing="4" text-anchor="end">IST</text>
+</svg>

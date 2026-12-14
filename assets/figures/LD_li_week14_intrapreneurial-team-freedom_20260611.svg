@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<defs><linearGradient id="wash" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F4EA"/><stop offset="1" stop-color="#EDE7D6"/></linearGradient></defs>
+<rect width="1200" height="1200" fill="url(#wash)"/>
+<rect width="1200" height="96" fill="#11403C"/><rect y="96" width="1200" height="6" fill="#D9912F"/>
+<text x="60" y="62" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="24" font-weight="600" letter-spacing="6">WEEK 14</text>
+<text x="1140" y="62" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="21" font-weight="600" letter-spacing="4" text-anchor="end">CH 6 · TEAM FREEDOM</text>
+<text x="60" y="178" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="50" font-weight="700">"Running my own office"</text>
+<text x="60" y="240" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="34" font-weight="400">Intrapreneurial Team Freedom — engineered, not declared</text>
+<text x="60" y="318" fill="#C25B3F" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="23" font-style="italic">Not venture-within-a-venture intrapreneurship: everyday entrepreneurial process, with real decisive power.</text>
+<g font-family="'Source Sans Pro',Calibri,sans-serif">
+<rect x="90" y="390" width="1020" height="160" rx="16" fill="#157A6E"/>
+<text x="130" y="442" fill="#D9912F" font-size="20" font-weight="700" letter-spacing="2">MOVE 1 — ALLOW</text>
+<text x="130" y="480" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="27" font-weight="700">Entrepreneurial behavior with decisive power</text>
+<text x="130" y="518" fill="#F7F4EA" font-size="20" opacity="0.92">ideas, initiative, resourcefulness, determination — teams decide client matters themselves</text>
+<rect x="90" y="570" width="1020" height="160" rx="16" fill="#3D8B7A"/>
+<text x="130" y="622" fill="#11403C" font-size="20" font-weight="700" letter-spacing="2">MOVE 2 — CREATE CONDITIONS</text>
+<text x="130" y="660" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="27" font-weight="700">Organizational freedom · meaningfulness · agreed safeguards</text>
+<text x="130" y="698" fill="#F7F4EA" font-size="20" opacity="0.92">structure that leaves room; work connected to purpose; few transparent boundaries (e.g. 60% norm)</text>
+<rect x="90" y="750" width="1020" height="160" rx="16" fill="#6FA287"/>
+<text x="130" y="802" fill="#11403C" font-size="20" font-weight="700" letter-spacing="2">MOVE 3 — MAINTAIN</text>
+<text x="130" y="840" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="27" font-weight="700">Protect the freedom · feed its eco-system · enhance coherence</text>
+<text x="130" y="878" fill="#11403C" font-size="20">coaches, platforms, peer teams sustain autonomy; shared purpose keeps 698 teams one organization</text>
+</g>
+<text x="600" y="985" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="24" font-style="italic" text-anchor="middle">Freedom without decision rights is decoration. Freedom without safeguards collapses at the first strain.</text>
+<rect y="1100" width="1200" height="100" fill="#11403C"/><rect y="1100" width="1200" height="3" fill="#D9912F"/>
+<text x="60" y="1140" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="21" font-style="italic">Organizational Innovation by Integrating Simplification — Learning from Buurtzorg Nederland</text>
+<text x="60" y="1168" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" opacity="0.85">Nandram, S. S. (2015). Springer. DOI 10.1007/978-3-319-11725-6</text>
+<text x="1140" y="1156" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" font-weight="700" letter-spacing="4" text-anchor="end">IST</text>
+</svg>

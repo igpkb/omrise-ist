@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<defs><linearGradient id="wash" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F4EA"/><stop offset="1" stop-color="#EDE7D6"/></linearGradient></defs>
+<rect width="1200" height="1200" fill="url(#wash)"/>
+<rect width="1200" height="96" fill="#11403C"/><rect y="96" width="1200" height="6" fill="#D9912F"/>
+<text x="60" y="62" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="24" font-weight="600" letter-spacing="6">WEEK 11</text>
+<text x="1140" y="62" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="21" font-weight="600" letter-spacing="4" text-anchor="end">CH 4 · FIVE ATTUNEMENTS</text>
+<text x="60" y="178" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="50" font-weight="700">Five ways to be in tune with a client</text>
+<text x="60" y="240" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="34" font-weight="400">audit each one separately — most organizations fail on rhythm or temporal</text>
+<text x="60" y="318" fill="#C25B3F" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="23" font-style="italic">Attunement is not a frontline courtesy. HQ, ICT and finance must attune to the client too.</text>
+<g font-family="'Source Sans Pro',Calibri,sans-serif">
+<rect x="90" y="380" width="1020" height="112" rx="14" fill="#157A6E"/>
+<text x="130" y="428" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="28" font-weight="700">1 · Rhythm</text>
+<text x="130" y="464" fill="#F7F4EA" font-size="20" opacity="0.92">synchronize to the client's daily and biological rhythms — who sets the pace, client or roster?</text>
+<rect x="90" y="506" width="1020" height="112" rx="14" fill="#3D8B7A"/>
+<text x="130" y="554" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="28" font-weight="700">2 · Professional</text>
+<text x="130" y="590" fill="#F7F4EA" font-size="20" opacity="0.92">trusting professionalism + holistic perception — medical, social, spiritual, emotional needs read together</text>
+<rect x="90" y="632" width="1020" height="112" rx="14" fill="#6FA287"/>
+<text x="130" y="680" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="28" font-weight="700">3 · Emotional</text>
+<text x="130" y="716" fill="#11403C" font-size="20">acknowledging humane values, even parenting responsibility — caring as commitment, not transaction</text>
+<rect x="90" y="758" width="1020" height="112" rx="14" fill="#D9912F"/>
+<text x="130" y="806" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="28" font-weight="700">4 · Context</text>
+<text x="130" y="842" fill="#11403C" font-size="20">engage social ties and community coherence; know where stakeholder interests conflict</text>
+<rect x="90" y="884" width="1020" height="112" rx="14" fill="#C25B3F"/>
+<text x="130" y="932" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="28" font-weight="700">5 · Temporal</text>
+<text x="130" y="968" fill="#F7F4EA" font-size="20" opacity="0.92">empathy-based care with an explicit independence trajectory — the relationship is temporary by design</text>
+</g>
+<text x="600" y="1050" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="24" font-style="italic" text-anchor="middle">Care for capabilities, not deficits — and let the client set the clock.</text>
+<rect y="1100" width="1200" height="100" fill="#11403C"/><rect y="1100" width="1200" height="3" fill="#D9912F"/>
+<text x="60" y="1140" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="21" font-style="italic">Organizational Innovation by Integrating Simplification — Learning from Buurtzorg Nederland</text>
+<text x="60" y="1168" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" opacity="0.85">Nandram, S. S. (2015). Springer. DOI 10.1007/978-3-319-11725-6</text>
+<text x="1140" y="1156" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" font-weight="700" letter-spacing="4" text-anchor="end">IST</text>
+</svg>

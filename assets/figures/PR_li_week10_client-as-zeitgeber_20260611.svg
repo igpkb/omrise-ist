@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<defs><linearGradient id="wash" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F4EA"/><stop offset="1" stop-color="#EDE7D6"/></linearGradient></defs>
+<rect width="1200" height="1200" fill="url(#wash)"/>
+<rect width="1200" height="96" fill="#11403C"/><rect y="96" width="1200" height="6" fill="#D9912F"/>
+<text x="60" y="62" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="24" font-weight="600" letter-spacing="6">WEEK 10</text>
+<text x="1140" y="62" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="21" font-weight="600" letter-spacing="4" text-anchor="end">CH 4 · ENTRAINMENT</text>
+<text x="60" y="178" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="50" font-weight="700">Who sets the clock?</text>
+<text x="60" y="240" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="34" font-weight="400">the client as Zeitgeber — the organization's pacemaker</text>
+<text x="60" y="318" fill="#C25B3F" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="23" font-style="italic">Entrainment: rhythms synchronize to a dominant pacer. The only question is which pacer your design has chosen.</text>
+<!-- left: roster as pacer -->
+<g font-family="'Source Sans Pro',Calibri,sans-serif">
+<rect x="90" y="390" width="500 " height="280" rx="16" fill="#FFFFFF" stroke="#C25B3F" stroke-width="3"/>
+<text x="340" y="438" fill="#C25B3F" font-size="25" font-weight="700" text-anchor="middle">ROSTER AS ZEITGEBER</text>
+<circle cx="220" cy="540" r="62" fill="#C25B3F"/>
+<text x="220" y="532" fill="#F7F4EA" font-size="17" text-anchor="middle">the</text><text x="220" y="554" fill="#F7F4EA" font-size="17" text-anchor="middle">schedule</text>
+<path d="M 300 540 L 420 540" stroke="#C25B3F" stroke-width="4"/><path d="M 405 525 L 432 540 L 405 555 Z" fill="#C25B3F"/>
+<circle cx="480" cy="540" r="48" fill="#EDE7D6" stroke="#C25B3F" stroke-width="2"/>
+<text x="480" y="546" fill="#8A4A3A" font-size="16" text-anchor="middle">client</text>
+<text x="340" y="642" fill="#8A4A3A" font-size="19" font-style="italic" text-anchor="middle">visits when the tariff allows; 30 strangers a month</text>
+<!-- right: client as pacer -->
+<rect x="610" y="390" width="500" height="280" rx="16" fill="#FFFFFF" stroke="#157A6E" stroke-width="3"/>
+<text x="860" y="438" fill="#157A6E" font-size="25" font-weight="700" text-anchor="middle">CLIENT AS ZEITGEBER</text>
+<circle cx="740" cy="540" r="62" fill="#157A6E"/>
+<text x="740" y="534" fill="#F7F4EA" font-size="17" text-anchor="middle">the client's</text><text x="740" y="556" fill="#F7F4EA" font-size="17" text-anchor="middle">life rhythm</text>
+<path d="M 820 540 L 940 540" stroke="#157A6E" stroke-width="4"/><path d="M 925 525 L 952 540 L 925 555 Z" fill="#157A6E"/>
+<circle cx="1000" cy="540" r="48" fill="#E5EFE8" stroke="#157A6E" stroke-width="2"/>
+<text x="1000" y="534" fill="#11403C" font-size="15" text-anchor="middle">team &amp;</text><text x="1000" y="554" fill="#11403C" font-size="15" text-anchor="middle">systems</text>
+<text x="860" y="642" fill="#157A6E" font-size="19" font-style="italic" text-anchor="middle">care, scheduling and ICT entrain to the client</text>
+</g>
+<!-- wave illustration -->
+<path d="M 110 800 Q 170 740 230 800 T 350 800 T 470 800 T 590 800 T 710 800 T 830 800 T 950 800 T 1070 800" stroke="#6FA287" stroke-width="5" fill="none"/>
+<path d="M 110 870 Q 170 810 230 870 T 350 870 T 470 870 T 590 870 T 710 870 T 830 870 T 950 870 T 1070 870" stroke="#D9912F" stroke-width="5" fill="none"/>
+<text x="600" y="930" fill="#5A5142" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="20" text-anchor="middle">two rhythms, one pace-setter: when the dominant rhythm is the client's, the second one falls in step</text>
+<text x="600" y="1020" fill="#11403C" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="24" font-style="italic" text-anchor="middle">If your roster drives the visit times, you are entraining the client to the organization. Reverse it.</text>
+<rect y="1100" width="1200" height="100" fill="#11403C"/><rect y="1100" width="1200" height="3" fill="#D9912F"/>
+<text x="60" y="1140" fill="#F7F4EA" font-family="'Source Serif Pro',Cambria,Georgia,serif" font-size="21" font-style="italic">Organizational Innovation by Integrating Simplification — Learning from Buurtzorg Nederland</text>
+<text x="60" y="1168" fill="#F7F4EA" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" opacity="0.85">Nandram, S. S. (2015). Springer. DOI 10.1007/978-3-319-11725-6</text>
+<text x="1140" y="1156" fill="#D9912F" font-family="'Source Sans Pro',Calibri,sans-serif" font-size="15" font-weight="700" letter-spacing="4" text-anchor="end">IST</text>
+</svg>

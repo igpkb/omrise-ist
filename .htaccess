@@ -1,0 +1,5 @@
+Options -Indexes
+DirectoryIndex index.html
+<IfModule mod_mime.c>
+  AddType application/octet-stream .bin
+</IfModule>
